@@ -134,7 +134,7 @@
         },
         "watchdog": {
             "hashes": [],
-            "version": "==2.1.9"
+            "version": "==7.1.1"
         },
         "yarl": {
             "hashes": [],
